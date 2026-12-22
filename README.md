@@ -1,39 +1,32 @@
-# Ghosty XStream v51.0 — Official Releases (Windows & Android)
+# Ghosty XStream — Official Sovereign Releases (v52.0)
 
-Official, signed, hardened end-user installers for **Ghosty XStream v51.0** on **Windows (7/10/11 64-bit)** and **Android Mobile & Smart TV (Android TV / Google TV)**.
+Welcome to the official public distribution repository for **Ghosty XStream** end-user installers (Windows & Android / Android TV).
 
-> [!NOTE]
-> This repository distributes **official signed installable binaries, SHA-256 verification checksums, and user policies only**. Source code, internal infrastructure, and credentials are never published here.
+> **Distribution Notice:** This repository hosts **compiled, hardened end-user installers and public policy documents only**. Source code and internal infrastructure remain private.
 
-## Downloads (v51.0)
+## Latest Release — v52.0 (Build 520000)
 
-Visit the [Releases](../../releases/latest) page to download the verified installers:
+### What's New in v52.0
+- **True Per-Pixel Alpha Transparent Fullscreen Liquid-Glass Bar (Windows):** Floats directly over the untouched 100% fullscreen movie with zero black box, zero video resizing, smooth slide/fade auto-hide, custom vector icons, interactive plasma scrubber, volume slider, and instant dropdown pickers for Audio, Subtitles, Aspect Ratio, Smart Fill, and Speed.
+- **Next-Gen Multi-Rip Auto-Subtitle Sync & Any-Language / Embedded Track AI Translation:** Queries multiple free subtitle sources + active torrent packs, downloads top rip variants (`WEB-DL`, `BluRay`, `BDRip`, `DVDRip`, `AMZN`, `NF`, `REMUX`), automatically scores and selects the best-synced subtitle for the live playing movie or exact `SxxEyy` episode, and automatically translates from ANY available language or integrated MKV/MP4 embedded subtitle track when your preferred language isn't available yet — working seamlessly in both the Integrated Cinema and External Players (VLC, PotPlayer, MPV, MPC-HC, MX Player).
+- **Android Subtitle Rendering & Search Upgrade:** Crisp dual-pass 2px outlined `Arial / White / Normal / Box: None` subtitle renderer directly over hardware video surfaces, live zero-restart styling, GZIP/redirect-safe subtitle fetching, and automatic current-episode search sync.
+- **Upgraded Animated Cursors, Trails, Hover/Click VFX & Android Touch Effects:** 10 animated physics cursors & plasma trails, 8 hover effects, 8 click VFX bursts, hardware-accelerated Android/Smart TV touch bursts & drag trails, 5 futuristic SFX packs, and interactive Live Preview Pads in Studio Settings.
+- **2D SDF Liquid Fission Search Bar:** Translucent smoked glass search capsule with glowing cyan-violet button and live poster-cover results.
+- **Fresh Windows 7 / 10 / 11 Ready:** Bundles essential Visual C++ Runtime & DirectX shader DLLs (`vcruntime140.dll`, `vcruntime140_1.dll`, `msvcp140.dll`, `concrt140.dll`, `d3dcompiler_47.dll`) out of the box.
 
-### Windows (Windows 7 / 10 / 11 — 64-bit Native C++20)
-- **`GhostyXStream_v51_Setup.exe`** — Standard Online/Self-Contained Installer (includes bundled `VCRUNTIME140.dll`, `MSVCP140.dll`, `CONCRT140.dll`, `D3DCompiler_47.dll`, and automatic Edge WebView2 detection/install for fresh Windows machines).
-- **`GhostyXStream_v51_FullOffline_Setup.exe`** — 100% Offline Complete Installer with bundled 64-bit libVLC runtime, DirectX/VC++ DLLs, and all 5 futuristic SFX packs.
+### Downloads ([v52.0 Release](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/tag/v52.0))
+| Platform | Installer / Package | Notes |
+| --- | --- | --- |
+| **Windows x64 (Standard)** | `GhostyXStream_v52_Setup.exe` | Pure native C++20 installer with VC++ & DirectX runtime DLLs |
+| **Windows x64 (Full Offline)** | `GhostyXStream_v52_FullOffline_Setup.exe` | Includes portable 64-bit libVLC + plugins (100% offline ready) |
+| **Android (Universal)** | `GhostyXStream-52.0-Native-Kotlin-Universal.apk` | R8-hardened, signed (v1+v2+v3), supports `arm64-v8a` & `armeabi-v7a` |
+| **Android (Modern 64-bit)** | `GhostyXStream-52.0-arm64-v8a.apk` | Lean 64-bit APK for modern Android phones & tablets |
+| **Android (32-bit Legacy)** | `GhostyXStream-52.0-armeabi-v7a.apk` | Lean 32-bit APK for older Android devices |
+| **Android TV / Smart TV** | `GhostyXStream-52.0-SmartTV-AndroidTV.apk` | Dedicated Leanback D-Pad TV edition |
+| **Integrity Verification** | `SHA256SUMS.txt` | Verify SHA-256 hashes before installation |
 
-### Android Mobile & Smart TV (Signed & Hardened APKs)
-- **`GhostyXStream-51.0-Native-Kotlin-Universal.apk`** — Recommended universal Android Mobile APK (`arm64-v8a` + `armeabi-v7a`).
-- **`GhostyXStream-51.0-arm64-v8a.apk`** — Optimized 64-bit ARM APK for modern Android phones & tablets.
-- **`GhostyXStream-51.0-armeabi-v7a.apk`** — Optimized 32-bit ARM APK for legacy Android devices.
-- **`GhostyXStream-51.0-SmartTV-AndroidTV.apk`** — Leanback D-Pad optimized Smart TV / Android TV / Fire TV APK.
-
-### Verification
-Verify every download against `SHA256SUMS.txt` attached to the release:
-```powershell
-Get-FileHash .\GhostyXStream_v51_Setup.exe -Algorithm SHA256
-```
-
-## What's New in v51.0
-- **Fresh Windows 7/10/11 Out-of-the-Box Compatibility**: Bundled VC++ runtime DLLs (`VCRUNTIME140.dll`, `MSVCP140.dll`, `CONCRT140.dll`), `D3DCompiler_47.dll`, Direct3D11/Direct3D9/WinGDI video fallback, and hardened TorrentCore startup.
-- **Smarter Subtitles & Live Zero-Restart Styling**: Default style set to **Arial / White / Normal / 2px Outline / Transparent Box (None)** with live style updates while video plays, automatic `SxxEyy` episode sync & track auto-selection, and community-verified subtitle sync voting.
-- **End-of-Season Auto/Manual Next Season**: Automatically streams the best next-season pack or fastest 1080p/2K/4K episode when a season finishes — or opens the next-season picker in Manual mode.
-- **2D SDF Liquid Fission Search Bar**: Smoked transparent glassy capsule with glowing gradient button and floating live poster cover results.
-- **Animated Custom Cursors, Hover/Click VFX & 5 Futuristic SFX Packs**: Configurable in Studio Settings with an interactive Live Preview Pad.
-- **Fullscreen UX Polish**: Smooth animated auto-hide control bar, 5-second idle fullscreen cursor hide, and animated transparent Liquid-Glass **Skip Intro** & **Play Next Episode** controls in both Normal and Fullscreen modes.
-
-## Policies
+## Policies & Security
 - [Privacy Policy](./PRIVACY_POLICY.md)
 - [Terms of Service](./TERMS_OF_SERVICE.md)
 - [Security Policy](./SECURITY.md)
+- [License](./LICENSE)
