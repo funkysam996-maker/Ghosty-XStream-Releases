@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>Ghosty XStream — Connecting to Watch Together Cinema</title>
+  <meta name="theme-color" content="#050814" />
+  <style>
+    :root {
+      --cyan: #00f5d4;
+      --violet: #7c3aed;
+      --pink: #f472b6;
+      --green: #00e676;
+      --bg: #040712;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at 22% 18%, rgba(124,58,237,.32), transparent 45%),
+                  radial-gradient(circle at 80% 78%, rgba(0,245,212,.24), transparent 48%),
+                  var(--bg);
+      color: #f8fafc;
+      display: flex; align-items: center; justify-content: center;
+      padding: 20px; overflow-x: hidden;
+    }
+    canvas#bgFx {
+      position: fixed; inset: 0; width: 100%; height: 100%;
+      pointer-events: none; z-index: 0;
+    }
+    .card {
+      position: relative; z-index: 2;
+      width: 100%; max-width: 490px;
+      border-radius: 28px;
+      background: linear-gradient(155deg, rgba(14,20,42,.86), rgba(6,10,24,.94));
+      border: 1.5px solid rgba(0,245,212,.38);
+      box-shadow: 0 28px 90px rgba(0,0,0,.78), 0 0 42px rgba(0,245,212,.16), inset 0 1px 0 rgba(255,255,255,.14);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      padding: 32px 26px 26px;
+      text-align: center;
+      animation: cardPop .65s cubic-bezier(.16,1,.3,1) both;
+    }
+    @keyframes cardPop {
+      from { opacity: 0; transform: translateY(24px) scale(.94); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .portal-wrap {
+      position: relative; width: 126px; height: 126px;
+      margin: 0 auto 20px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .ring {
+      position: absolute; inset: 0; border-radius: 50%;
+      border: 2.5px solid transparent;
+      border-top-color: var(--cyan);
+      border-right-color: var(--violet);
+      animation: spin 2.2s linear infinite;
+      filter: drop-shadow(0 0 10px rgba(0,245,212,.6));
+    }
+    .ring.r2 {
+      inset: 10px;
+      border-top-color: var(--pink);
+      border-left-color: var(--green);
+      border-right-color: transparent;
+      animation: spinRev 1.65s linear infinite;
+    }
+    .ring.r3 {
+      inset: 22px;
+      border: 1.5px dashed rgba(255,255,255,.28);
+      animation: spin 6s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes spinRev { to { transform: rotate(-360deg); } }
+    .avatar-core {
+      width: 68px; height: 68px; border-radius: 50%;
+      background: linear-gradient(135deg, rgba(124,58,237,.55), rgba(0,245,212,.38));
+      border: 2px solid rgba(255,255,255,.65);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 30px; overflow: hidden;
+      box-shadow: 0 0 26px rgba(0,245,212,.45);
+      animation: breathe 2.4s ease-in-out infinite;
+    }
+    .avatar-core img { width: 100%; height: 100%; object-fit: cover; }
+    @keyframes breathe {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 5px 13px; border-radius: 999px;
+      background: rgba(0,245,212,.12);
+      border: 1px solid rgba(0,245,212,.36);
+      color: var(--cyan); font-size: 11px; font-weight: 800;
+      letter-spacing: .12em; text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .dot-live {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 10px var(--green);
+      animation: pulse 1.3s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .45; transform: scale(1.3); } }
+    h1 {
+      font-size: 22px; font-weight: 800; line-height: 1.25;
+      background: linear-gradient(90deg, #ffffff, #00f5d4, #a78bfa);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+      margin-bottom: 8px;
+    }
+    .sub {
+      color: #cbd5e1; font-size: 13.5px; line-height: 1.45;
+      margin-bottom: 18px;
+    }
+    .room-box {
+      background: rgba(8,14,32,.78);
+      border: 1px solid rgba(148,163,184,.24);
+      border-radius: 16px; padding: 14px 16px;
+      margin-bottom: 18px; text-align: left;
+      display: flex; flex-direction: column; gap: 6px;
+    }
+    .room-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12.5px; }
+    .room-lbl { color: #94a3b8; font-weight: 600; }
+    .room-val { color: #f8fafc; font-weight: 700; text-align: right; }
+    .code-badge {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--cyan); background: rgba(0,245,212,.12);
+      border: 1px solid rgba(0,245,212,.35);
+      padding: 3px 9px; border-radius: 8px; font-size: 13px; letter-spacing: .06em;
+    }
+    .progress-track {
+      height: 5px; width: 100%; border-radius: 99px;
+      background: rgba(255,255,255,.08); overflow: hidden;
+      margin-bottom: 16px;
+    }
+    .progress-bar {
+      height: 100%; width: 35%; border-radius: 99px;
+      background: linear-gradient(90deg, var(--violet), var(--cyan), var(--green));
+      animation: slideProg 1.6s ease-in-out infinite;
+    }
+    @keyframes slideProg {
+      0% { transform: translateX(-110%); }
+      100% { transform: translateX(320%); }
+    }
+    .status-line {
+      font-size: 12px; color: #94a3b8; margin-bottom: 18px; min-height: 18px;
+    }
+    .actions { display: flex; flex-direction: column; gap: 10px; }
+    .btn {
+      width: 100%; border: none; border-radius: 14px; cursor: pointer;
+      font-size: 14px; font-weight: 800; padding: 13px 16px;
+      text-decoration: none; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      transition: transform .16s ease, box-shadow .16s ease, filter .16s ease;
+    }
+    .btn:hover { transform: translateY(-2px); filter: brightness(1.08); }
+    .btn:active { transform: scale(.98); }
+    .btn-primary {
+      color: #041016;
+      background: linear-gradient(95deg, #00e676, #00f5d4);
+      box-shadow: 0 10px 30px rgba(0,245,212,.35);
+    }
+    .btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    .btn-glass {
+      color: #f8fafc; font-size: 12.5px; padding: 11px 12px;
+      background: rgba(255,255,255,.07);
+      border: 1px solid rgba(255,255,255,.16);
+    }
+    .footer-brand {
+      margin-top: 18px; font-size: 11px; color: #64748b; letter-spacing: .08em;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="bgFx"></canvas>
+  <main class="card">
+    <div class="portal-wrap">
+      <div class="ring"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+      <div class="avatar-core" id="leaderAvatar">👑</div>
+    </div>
+
+    <div class="pill"><span class="dot-live"></span> WATCH TOGETHER SYNC</div>
+    <h1 id="headline">Connecting to Cinema Room...</h1>
+    <p class="sub" id="subline">Opening Ghosty XStream and syncing your playback &amp; live room chat automatically.</p>
+
+    <div class="room-box">
+      <div class="room-row"><span class="room-lbl">Room Code</span><span class="code-badge" id="roomCodeTxt">GXS-WT</span></div>
+      <div class="room-row"><span class="room-lbl">Leader</span><span class="room-val" id="leaderNameTxt">Ghosty Leader</span></div>
+      <div class="room-row"><span class="room-lbl">Now Playing</span><span class="room-val" id="mediaTitleTxt">Synced Cinema Session</span></div>
+      <div class="room-row"><span class="room-lbl">Viewers Connected</span><span class="room-val" id="memberCountTxt">Live Sync Ready</span></div>
+    </div>
+
+    <div class="progress-track"><div class="progress-bar"></div></div>
+    <div class="status-line" id="statusLine">Launching Ghosty XStream deep link...</div>
+
+    <div class="actions">
+      <a class="btn btn-primary" id="openAppBtn" href="#">🚀 Open Ghosty XStream &amp; Join Room</a>
+      <div class="btn-row">
+        <button class="btn btn-glass" id="copyCodeBtn" type="button">📋 Copy Room Code</button>
+        <a class="btn btn-glass" id="downloadBtn" href="https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest" target="_blank" rel="noopener">⬇ Get Ghosty App</a>
+      </div>
+    </div>
+    <div class="footer-brand">GHOSTY XSTREAM • SOVEREIGN MULTI-PLATFORM CINEMA</div>
+  </main>
+
+  <script>
+    (function () {
+      const SUPA_URL = "https://uxuqqezrpawrmrngvkpv.supabase.co";
+      const SUPA_ANON = "sb_publishable_TtaQwSO_i1p1MpTuXozDOw_U_3qv6u-";
+      const params = new URLSearchParams(window.location.search);
+      const roomCode = (params.get("room") || params.get("code") || "").trim().toUpperCase();
+      const leaderParam = (params.get("leader") || "").trim();
+      const titleParam = (params.get("title") || "").trim();
+
+      const roomEl = document.getElementById("roomCodeTxt");
+      const leaderEl = document.getElementById("leaderNameTxt");
+      const titleEl = document.getElementById("mediaTitleTxt");
+      const membersEl = document.getElementById("memberCountTxt");
+      const avatarEl = document.getElementById("leaderAvatar");
+      const statusEl = document.getElementById("statusLine");
+      const headlineEl = document.getElementById("headline");
+      const openBtn = document.getElementById("openAppBtn");
+      const copyBtn = document.getElementById("copyCodeBtn");
+
+      const safeRoom = roomCode || "GXS-WT-LIVE";
+      roomEl.textContent = safeRoom;
+      if (leaderParam) leaderEl.textContent = leaderParam;
+      if (titleParam) titleEl.textContent = titleParam;
+
+      const deepLink = "ghostyxstream://join?room=" + encodeURIComponent(safeRoom)
+        + (leaderParam ? "&leader=" + encodeURIComponent(leaderParam) : "")
+        + (titleParam ? "&title=" + encodeURIComponent(titleParam) : "");
+
+      const isAndroid = /Android/i.test(navigator.userAgent);
+      const isIos = /iPhone|iPad|iPod/i.test(navigator.userAgent);
+      const fallbackUrl = encodeURIComponent(window.location.href);
+      const androidIntent = "intent://join?room=" + encodeURIComponent(safeRoom)
+        + "#Intent;scheme=ghostyxstream;package=org.ghosty.cybermatrix;S.browser_fallback_url=" + fallbackUrl + ";end";
+
+      openBtn.href = isAndroid ? androidIntent : deepLink;
+      if (isIos) {
+        const iosPwaBtn = document.createElement("a");
+        iosPwaBtn.className = "btn btn-glass";
+        iosPwaBtn.href = "https://uxuqqezrpawrmrngvkpv.supabase.co/storage/v1/object/public/releases/ios/app/index.html?room=" + encodeURIComponent(safeRoom);
+        iosPwaBtn.textContent = "📱 Open in iOS Web App";
+        document.querySelector(".actions")?.appendChild(iosPwaBtn);
+      }
+
+      copyBtn.addEventListener("click", function () {
+        const text = safeRoom;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(function () {
+            copyBtn.textContent = "✓ Copied: " + text;
+            setTimeout(function () { copyBtn.textContent = "📋 Copy Room Code"; }, 2200);
+          });
+        } else {
+          window.prompt("Copy Watch Together Room Code:", text);
+        }
+      });
+
+      // Query live Supabase Watch Together Room Preview (non-blocking)
+      if (roomCode) {
+        fetch(SUPA_URL + "/rest/v1/rpc/rpc_wt_get_room_preview", {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+            "apikey": SUPA_ANON
+          },
+          body: JSON.stringify({ p_room_code: roomCode })
+        }).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+          if (!data || data.status !== "ok" || !data.room) return;
+          const rm = data.room;
+          if (rm.host_nickname) leaderEl.textContent = rm.host_nickname;
+          if (rm.title) titleEl.textContent = rm.title + (rm.season > 0 ? " • S" + String(rm.season).padStart(2, "0") + "E" + String(rm.episode || 1).padStart(2, "0") : "");
+          if (rm.poster_url && rm.poster_url.startsWith("http")) {
+            let pImg = document.getElementById("roomPosterImg");
+            if (!pImg) {
+              pImg = document.createElement("img");
+              pImg.id = "roomPosterImg";
+              pImg.style.cssText = "width:100%;max-height:170px;object-fit:cover;border-radius:12px;margin-bottom:8px;border:1px solid rgba(0,245,212,.3);";
+              document.querySelector(".room-box")?.prepend(pImg);
+            }
+            pImg.src = rm.poster_url;
+          }
+          if (rm.host_avatar_url) {
+            avatarEl.innerHTML = "";
+            const img = document.createElement("img");
+            img.src = rm.host_avatar_url;
+            img.alt = rm.host_nickname || "Leader";
+            avatarEl.appendChild(img);
+          }
+          const cnt = Number(data.member_count || 1);
+          membersEl.textContent = cnt + (cnt === 1 ? " viewer in room" : " viewers synced live");
+          headlineEl.textContent = "Join " + (rm.host_nickname || "Leader") + "'s Cinema";
+        }).catch(function () {});
+      }
+
+      // Auto-trigger deep link after brief animated orbital reveal
+      setTimeout(function () {
+        statusEl.textContent = "Handing off to Ghosty XStream app (" + safeRoom + ")...";
+        try {
+          window.location.href = isAndroid ? androidIntent : deepLink;
+        } catch (_) {}
+      }, 950);
+
+      setTimeout(function () {
+        statusEl.textContent = "If the app did not open automatically, tap the button below or paste " + safeRoom + " inside Watch Together.";
+      }, 3600);
+
+      // Lightweight orbital starfield particle canvas
+      const cv = document.getElementById("bgFx");
+      const ctx = cv.getContext("2d");
+      let W = 0, H = 0;
+      const pts = Array.from({ length: 44 }, function (_, i) {
+        return {
+          x: Math.random(), y: Math.random(),
+          r: 1 + (i % 3) * 0.9,
+          vx: (Math.random() - 0.5) * 0.0005,
+          vy: -0.00025 - Math.random() * 0.0004,
+          col: i % 3 === 0 ? "#00f5d4" : (i % 3 === 1 ? "#7c3aed" : "#f472b6"),
+          ph: Math.random() * 6.28
+        };
+      });
+      function resize() {
+        W = cv.width = window.innerWidth;
+        H = cv.height = window.innerHeight;
+      }
+      window.addEventListener("resize", resize);
+      resize();
+      function tick(t) {
+        ctx.clearRect(0, 0, W, H);
+        const s = t * 0.001;
+        for (let i = 0; i < pts.length; i++) {
+          const p = pts[i];
+          p.x = (p.x + p.vx + 1) % 1;
+          p.y = (p.y + p.vy + 1) % 1;
+          const a = 0.25 + 0.55 * (0.5 + 0.5 * Math.sin(s * 2.1 + p.ph));
+          ctx.globalAlpha = a;
+          ctx.fillStyle = p.col;
+          ctx.beginPath();
+          ctx.arc(p.x * W, p.y * H, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    })();
+  </script>
+</body>
+</html>
