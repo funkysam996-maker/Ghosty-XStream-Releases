@@ -1,14 +1,22 @@
-Ghosty XStream End-User Binary Distribution License
-Copyright (c) 2026 Ghosty XStream Sovereign Labs. All rights reserved.
+Ghosty XStream Proprietary End-User Distribution License
+Copyright (c) 2025-2026 Samuel Gabriel Mărgean (Ghosty XStream Studio)
+All Rights Reserved.
 
-Permission is hereby granted to download, install, and run the official
-unmodified Ghosty XStream release installers and APKs published in this
-repository for personal, non-commercial use.
+Permission is granted solely to download, install, and run official, unmodified
+release binaries of Ghosty XStream for personal, non-commercial, lawful use in
+strict accordance with the accompanying End User License Agreement (EULA.md).
 
-Redistribution of modified binaries, removal of copyright notices, or
-reverse engineering of compiled release binaries is not permitted without
-prior written permission.
+Without prior express written authorization from the Copyright Holder:
+  - Redistribution, repackaging, rebranding, or commercial resale is prohibited.
+  - Reverse engineering, decompilation, binary patching, or removal of author
+    attribution and digital signatures is prohibited.
+  - Unauthorized use of the Ghosty XStream name, Sovereign Plasma Crown emblem,
+    or custom brand assets is prohibited.
+
+Third-party open-source libraries bundled with or dynamically linked by the
+Software (including libVLC under LGPLv2.1+) remain governed by their respective
+open-source licenses.
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IMPLIED. IN NO EVENT SHALL THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
