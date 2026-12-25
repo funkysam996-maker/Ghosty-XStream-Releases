@@ -1,37 +1,68 @@
-# Ghosty XStream — Official Sovereign Releases (v53.1)
+# Ghosty XStream v61.0 (`Build 610000`) — Official Releases
 
-Welcome to the official public distribution repository for **Ghosty XStream** end-user installers (Windows & Android / Android TV).
+> **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows & Android / Smart TV**
+> *Crowned Sovereign Plasma Edition • Zero-Downloads-Pollution Cache • 28-Language Smart Subtitles • Universal Watch Together • Optional 10 TB Personal Google Drive Cloud Cinema*
 
-> **Distribution Notice:** This repository hosts **compiled, hardened end-user installers and public policy documents only**. Source code and internal infrastructure remain private.
+---
 
-## Latest Release — v53.1 (Build 530100)
+## Official Downloads (v61.0 — Latest)
 
-### What's New in v53.1
-- **Android & Smart TV Real-Device Playback Stability & Low-Storage Guardian:**
-  - Automatically detects expired/evicted ephemeral loopback torrent URLs (`127.0.0.1:<port>/stream/video_N.*`), resumes paused swarms cleanly, and re-arms live torrents from the queue or Watch History magnet instead of hitting LibVLC `EncounteredError`.
-  - Prevents ephemeral loopback URLs from polluting Watch History on Android, Windows, and iOS, and resumes the exact `file_index` + `SxxEyy` episode reliably.
-  - Cross-volume low-storage recovery automatically reclaims stale downloaded update APKs and orphaned torrent cache folders across internal/SD volumes while protecting the actively playing stream.
-- **Windows Native Fullscreen Liquid-Glass Top Header Pill & Overlay Wheel Volume:**
-  - True per-pixel alpha smoked liquid-glass **Top Title + Remaining Time + Wall Clock + Live Sub-Delay** pill glides smoothly in sync with the transparent lower control bar (ZERO black box, ZERO video resize).
-  - Mouse-wheel volume control now works seamlessly even while hovering over the fullscreen liquid-glass bar.
-- **All 10 Complex Smart Subtitle Detection & Injection Cores (Toggleable in Settings):**
-  - Unlimited `S01–S99 / E01–E999` strict episode-lock, atomic old-subtitle purge, multi-rip pack scorer, 64-bit OSHash, auto FPS drift heal, torrent/embedded extraction, any-language 4-thread AI translation, post-injection track watchdog, UTF-8-safe multi-charset healer, and Supabase community cache + external staging.
-- **Linux Thread-Safe Cloud Updater:** Hardened background download progress/finish signaling to eliminate Qt widget teardown races.
-- **Fresh Windows 7 / 10 / 11 Ready:** Bundles Visual C++ Runtime & DirectX shader DLLs (`vcruntime140.dll`, `vcruntime140_1.dll`, `msvcp140.dll`, `concrt140.dll`, `d3dcompiler_47.dll`).
+Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page and verify integrity against `SHA256SUMS.txt`:
 
-### Downloads ([v53.1 Release](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/tag/v53.1))
-| Platform | Installer / Package | Notes |
-| --- | --- | --- |
-| **Windows x64 (Standard)** | `GhostyXStream_v53_Setup.exe` | Pure native C++20 installer with VC++ & DirectX runtime DLLs |
-| **Windows x64 (Full Offline)** | `GhostyXStream_v53_FullOffline_Setup.exe` | Includes portable 64-bit libVLC + plugins (100% offline ready) |
-| **Android (Universal)** | `GhostyXStream-53.1-Native-Kotlin-Universal.apk` | R8-hardened, signed (v1+v2+v3), supports `arm64-v8a` & `armeabi-v7a` |
-| **Android (Modern 64-bit)** | `GhostyXStream-53.1-arm64-v8a.apk` | Lean 64-bit APK for modern Android phones & tablets |
-| **Android (32-bit Legacy)** | `GhostyXStream-53.1-armeabi-v7a.apk` | Lean 32-bit APK for older Android devices |
-| **Android TV / Smart TV** | `GhostyXStream-53.1-SmartTV-AndroidTV.apk` | Dedicated Leanback D-Pad TV edition |
-| **Integrity Verification** | `SHA256SUMS.txt` | Verify SHA-256 hashes before installation |
+| Platform | Recommended Package | Notes |
+|---|---|---|
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v61_Setup.exe` | Online installer (~19 MB). Native C++20 + WebView2 + 64-bit libVLC + Rust core (Zero Python). |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v61_FullOffline_Setup.exe` | 100% self-contained offline setup (~88 MB) bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v61.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-61.0-arm64-v8a.apk` | Signed release APK (`versionCode 610000`) with Liquid-Glass Dock & hardware-accelerated playback. |
+| **Android Mobile (Universal)** | `GhostyXStream-61.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-61.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
-## Policies & Security
-- [Privacy Policy](./PRIVACY_POLICY.md)
-- [Terms of Service](./TERMS_OF_SERVICE.md)
-- [Security Policy](./SECURITY.md)
-- [License](./LICENSE)
+---
+
+## Installation Instructions
+
+### Windows (10 / 11 64-bit)
+1. Download **`GhostyXStream_v61_Setup.exe`** (or **`GhostyXStream_v61_FullOffline_Setup.exe`** for offline installs).
+2. Run the installer. If Windows SmartScreen prompts for an unrecognized publisher, click **More info → Run anyway** (you can verify the file hash against `SHA256SUMS.txt` first).
+3. The installer automatically closes older versions safely, registers desktop & Start Menu shortcuts with the new crowned **Sovereign Plasma** icon, and refreshes Windows Explorer's icon cache.
+4. **Zero Downloads Pollution:** All transient stream & subtitle caches live strictly inside `%LOCALAPPDATA%\GhostyXStream\cache` and auto-clean on exit. Snapshots save to `Pictures\GhostySnapshots`.
+
+### Android & Smart TV
+1. Download **`GhostyXStream-61.0-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-61.0-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
+2. Enable **Install unknown apps** for your browser or file manager when prompted.
+3. Tap the APK to install or upgrade directly over any previous Ghosty XStream release (your local settings, vault, and profile stay preserved).
+
+---
+
+## How to Update
+- **Automatic In-App OTA Updates:** Open **Studio / Profile → Check for Updates**. Whenever a newer version is published, Ghosty XStream verifies the SHA-256 checksum and applies the update cleanly in one click.
+- **Manual Update:** Simply download and run the latest `Setup.exe` or `.apk` from the Latest Release — your saved settings, profile, and watchlist migrate automatically.
+
+---
+
+## Key Highlights in v61.0
+- **Ultra-Low Windows RAM & CPU:** WebView2 renderer capped cleanly (~143–174 MB RAM, **~1.2% WebView2 CPU** during fullscreen 64-bit libVLC playback).
+- **5 Upgraded Animated Brand Emblems:** Crowned icy-plasma **Sovereign Plasma Crown (`solar_aegis`)** default icon across all platforms + new **Astral Horizon Star (`astral_horizon`)**.
+- **28-Language Smart Subtitles & Diacritics Core:** Exact release-year disambiguation (no remake mix-ups), automatic stale series/movie state purge, sticky language memory, and universal CP1250/1251/1253/1254/1255/1256 + UTF-8 mojibake repair.
+- **Smart Intro & Credits+3s Detection:** Powered by IntroDB + chapter markers so **Skip Intro** jumps to the exact intro end and **Play Next Episode / Play Next Season** appears 3 seconds into credits.
+- **Universal Watch Together & Social:** Top-left auto-hide Liquid-Glass HUD (Admin avatar, dynamic green/cyan/red sync ring, 3s left tuck + hover/swipe recall), Co-Admin 3-movie session cap with Admin Approval/Decline/Room-Vote banner, conditional `+ Friend` button, and real-time incoming Friend Request glass popups.
+- **AAA Interactive Seasonal & Weather VFX Engine:** Photorealistic Unreal/Cyberpunk sprites (compact top-rim crystal Christmas & prism Neon bulbs with pendulum hover sway, sub-zero glacial frost corners, volumetric storm clouds with click-to-strike HDR forked lightning, zero-halo Gothic Vampire Bats with upside-down perching & sonar swoop, ledge-snapped Holographic Spirit Hare with sitting/nibbling/scratching idle & click super-leap, macro snowflakes, and 3D velvet rose petals / sakura / maple / emerald leaves) with live Size, Intensity & Animation Style Studio controls — auto-pausing to 0% CPU during active video playback.
+- **Optional Personal Cloud Storage Integration:** Compatible with user-owned Google Drive / `rclone` personal media libraries (`Movies/<Title> (<Year>)/Subs/` & `Series/<Title> (<Year>)/Season XX/Subs/`).
+
+---
+
+## Keyboard & Touch Controls
+- **Desktop:** `Space` Play/Pause • `F` / Double-Click Fullscreen • `← / →` Seek ±10s • `↑ / ↓` Volume • `S` / `C` Cycle Subtitles • `Ctrl+K` Command Palette • `Esc` Exit Fullscreen
+- **Android Touch:** Left-edge vertical swipe = Brightness (side gauge) • Right-edge vertical swipe = Volume (side gauge) • Horizontal hold-and-swipe = Center animated skip preview (`±90s`) • Double-tap left/right = ±10s
+
+---
+
+## Legal, Licensing & Author Protection
+Use of Ghosty XStream is governed by our legal policies included in this repository:
+- [End User License Agreement (EULA)](./EULA.md)
+- [Privacy & Security Policy](./PRIVACY_POLICY.md)
+- [Copyright, Intellectual Property & DMCA Compliance Notice](./COPYRIGHT_DMCA.md)
+- [Author Rights & Distribution License](./LICENSE)
+
+**Copyright © 2025–2026 Samuel Gabriel Mărgean (Ghosty XStream Studio). All Rights Reserved.**
