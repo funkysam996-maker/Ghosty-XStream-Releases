@@ -2,7 +2,7 @@
 
 **Effective Date:** December 25, 2026
 **Author & Copyright Holder:** Samuel Gabriel Mărgean (Ghosty XStream Studio)
-**Software Covered:** Ghosty XStream v62.0 and all subsequent updates, binaries, installers, APKs, libraries, artwork, animated icons, UI themes, and accompanying documentation (collectively, the **"Software"**).
+**Software Covered:** Ghosty XStream v62.1 and all subsequent updates, binaries, installers, APKs, libraries, artwork, animated icons, UI themes, and accompanying documentation (collectively, the **"Software"**).
 
 BY DOWNLOADING, INSTALLING, COPYING, OR USING THE SOFTWARE, YOU AGREE TO BE BOUND BY THE TERMS OF THIS END USER LICENSE AGREEMENT ("EULA"). IF YOU DO NOT AGREE, DO NOT INSTALL OR USE THE SOFTWARE.
 
