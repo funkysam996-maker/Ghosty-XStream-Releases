@@ -1,57 +1,59 @@
-# Ghosty XStream v62.1 (`Build 620100`) — Official Releases
+# Ghosty XStream v63.0 (`Build 630000`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows & Android / Smart TV**
-> *Crowned Sovereign Plasma Edition • Zero-Downloads-Pollution Cache • 28-Language Smart Subtitles • Universal Watch Together • Optional 10 TB Personal Google Drive Cloud Cinema*
+> *Cloud-First Full-Season Play • Pinned 10TB Cloud Library • Animated Subtitle Vote & Cloud Auto-Save • On-Demand 20s Audio Speech Sync • Volumetric 3D Cyber-Hare • Fast 10TB Google Drive CDN OTA Updates*
 
 ---
 
-## Official Downloads (v62.1 — Latest)
+## Official Downloads (v63.0 — Latest)
 
 Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page and verify integrity against `SHA256SUMS.txt`:
 
 | Platform | Recommended Package | Notes |
 |---|---|---|
-| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v62_Setup.exe` | Online installer (~19 MB). Native C++20 + WebView2 + 64-bit libVLC + Rust core (Zero Python). |
-| **Windows Full Offline (64-bit)** | `GhostyXStream_v62_FullOffline_Setup.exe` | 100% self-contained offline setup (~88 MB) bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v62.1_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-62.1-arm64-v8a.apk` | Signed release APK (`versionCode 620100`) with Liquid-Glass Dock & hardware-accelerated playback. |
-| **Android Mobile (Universal)** | `GhostyXStream-62.1-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-62.1-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v63_Setup.exe` | Online installer (~24 MB). Native C++20 + WebView2 + 64-bit libVLC (Zero Python). |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v63_FullOffline_Setup.exe` | 100% self-contained offline setup (~93 MB) bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v63.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-63.0-arm64-v8a.apk` | Signed release APK (`versionCode 630000`) with Pinned 10TB Cloud Cinema shelf, Liquid-Glass Dock & hardware-accelerated playback. |
+| **Android Mobile (Universal)** | `GhostyXStream-63.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-63.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
 ## Installation Instructions
 
 ### Windows (10 / 11 64-bit)
-1. Download **`GhostyXStream_v62_Setup.exe`** (or **`GhostyXStream_v62_FullOffline_Setup.exe`** for offline installs).
-2. Run the installer. If Windows SmartScreen prompts for an unrecognized publisher, click **More info → Run anyway** (you can verify the file hash against `SHA256SUMS.txt` first).
-3. The installer automatically closes older versions safely, registers desktop & Start Menu shortcuts with the new crowned **Sovereign Plasma** icon, and refreshes Windows Explorer's icon cache.
+1. Download **`GhostyXStream_v63_Setup.exe`** (or **`GhostyXStream_v63_FullOffline_Setup.exe`** for offline installs).
+2. Run the installer. If Windows SmartScreen prompts for an unrecognized publisher, click **More info → Run anyway** (verify the file hash against `SHA256SUMS.txt` first).
+3. The installer safely closes older versions, registers desktop & Start Menu shortcuts, and refreshes Windows Explorer's icon cache.
 4. **Zero Downloads Pollution:** All transient stream & subtitle caches live strictly inside `%LOCALAPPDATA%\GhostyXStream\cache` and auto-clean on exit. Snapshots save to `Pictures\GhostySnapshots`.
 
 ### Android & Smart TV
-1. Download **`GhostyXStream-62.1-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-62.1-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
+1. Download **`GhostyXStream-63.0-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-63.0-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
 2. Enable **Install unknown apps** for your browser or file manager when prompted.
 3. Tap the APK to install or upgrade directly over any previous Ghosty XStream release (your local settings, vault, and profile stay preserved).
 
 ---
 
 ## How to Update
-- **Automatic In-App OTA Updates:** Open **Studio / Profile → Check for Updates**. Whenever a newer version is published, Ghosty XStream verifies the SHA-256 checksum and applies the update cleanly in one click.
-- **Manual Update:** Simply download and run the latest `Setup.exe` or `.apk` from the Latest Release — your saved settings, profile, and watchlist migrate automatically.
+- **Fast Automatic In-App OTA Updates (10TB Google Drive CDN + Supabase Failover):** Open **Studio / Profile → Check for Updates**. Ghosty XStream fetches updates directly from our high-speed **10TB Google Drive CDN** with automatic failover to Supabase Storage & GitHub, verifying PE/APK signatures and exact SHA-256 checksums before applying.
+- **Manual Update:** Download and run the latest `Setup.exe` or `.apk` from the Latest Release — your saved settings, profile, and watchlist migrate automatically.
 
 ---
 
-## Key Highlights in v62.1
-- **Watch Together Zero-Loop Frame Sync & Deterministic Cloud Subtitles (NEW in v62.1):** Native C++20 Background Admin Sync Engine keeps exact `libVLC` timestamps streaming every 3.5s & instantaneously on fullscreen controls even with WebView2 hidden; Keyframe-Safe Anti-Loop Hysteresis (`1.06×/0.94×` micro-rate glide, 6.5s seek cooldown, stale snapshot guard) eliminates 2–4s playback loops across Android/Windows/Linux; deterministic SHA-256 cloud `.srt` uploads + semantic deduplication stop repeated subtitle reloads and give Admins/Co-Admins instant subtitle/OFF control.
-- **Episode-Swap Smart Subtitle Auto-Sync & Admin Pre-Broadcast Verification (NEW in v62.1):** Resets stale `subDelayMs` / `spu_delay` and clears prior episode subtitle caches on every episode swap (`Ep 1 → 2 → 3`), enforces strict `SxxExx` hard-reject + exact `-GROUP` release matching + 9s live-duration alignment + Core-5 PAL↔NTSC auto-heal, and ensures Watch Together Admins only broadcast Episode N+1's subtitle after sync verifies cleanly.
-- **10TB Google Drive Deduplication, Authentic Posters, Exact-Match Trailers & 6-Stage Integrity Gate (NEW in v62.1):** Groups cached Series cleanly into 1 card per show with a Cached Episodes quick-picker (plus new `☁ 10TB Cloud` mode pill on Android/Smart TV), replaces attachment-blocked Drive poster links with instant `HTTP 200` inline covers, prioritizes exact IMDb-ID official trailers (eliminating mismatched/duplicated clips), and hardens the Oracle Cloud Worker with `ffprobe` + 3-point `ffmpeg` frame decode verification and automatic rollback on failed uploads.
-- **Ultra-Low Windows RAM & CPU:** WebView2 renderer capped cleanly (~143–174 MB RAM, **~1.2% WebView2 CPU** during fullscreen 64-bit libVLC playback).
-- **5 Upgraded Animated Brand Emblems:** Crowned icy-plasma **Sovereign Plasma Crown (`solar_aegis`)** default icon across all platforms + new **Astral Horizon Star (`astral_horizon`)**.
-- **28-Language Smart Subtitles & Diacritics Core:** Exact release-year disambiguation (no remake mix-ups), automatic stale series/movie state purge, sticky language memory, and universal CP1250/1251/1253/1254/1255/1256 + UTF-8 mojibake repair.
-- **Smart Intro & Credits+3s Detection:** Powered by IntroDB + chapter markers so **Skip Intro** jumps to the exact intro end and **Play Next Episode / Play Next Season** appears 3 seconds into credits.
-- **Universal Watch Together & Social:** Top-left auto-hide Liquid-Glass HUD (Admin avatar, dynamic green/cyan/red sync ring, 3s left tuck + hover/swipe recall), Co-Admin 3-movie session cap with Admin Approval/Decline/Room-Vote banner, conditional `+ Friend` button, and real-time incoming Friend Request glass popups.
-- **AAA Interactive Seasonal & Weather VFX Engine:** Photorealistic Unreal/Cyberpunk sprites (compact top-rim crystal Christmas & prism Neon bulbs with pendulum hover sway, sub-zero glacial frost corners, volumetric storm clouds with click-to-strike HDR forked lightning, zero-halo Gothic Vampire Bats with upside-down perching & sonar swoop, ledge-snapped Holographic Spirit Hare with sitting/nibbling/scratching idle & click super-leap, macro snowflakes, and 3D velvet rose petals / sakura / maple / emerald leaves) with live Size, Intensity & Animation Style Studio controls — auto-pausing to 0% CPU during active video playback.
-- **Optional Personal Cloud Storage Integration:** Compatible with user-owned Google Drive / `rclone` personal media libraries (`Movies/<Title> (<Year>)/Subs/` & `Series/<Title> (<Year>)/Season XX/Subs/`).
+## Key Highlights in v63.0
+- **Universal 10TB Cloud Library & Cloud-First Full-Season Play (NEW in v63.0):**
+  - Dedicated pinned **`☁ 10TB Cloud Cinema`** home shelf right at the top of Android & Smart TV Discover, plus **`☁ 10TB Cloud`** tabs on Windows, Linux, and iOS PWA so every cloud-stored movie, series, and season is immediately accessible everywhere.
+  - Opening any cached Movie or Series Season turns the Cloud Orb **🟢 GREEN**, pins a **⚡ Play Full Season (Ep 1 → Finale • 0 Peers)** hero card + 1-click episode pills, and collapses P2P torrents cleanly underneath as an optional fallback.
+- **Animated Floating Subtitle Vote Popup (Normal + Fullscreen) & Cloud Auto-Save (NEW in v63.0):**
+  - Compact Liquid-Glass popup appears in BOTH Normal and Fullscreen playback: **`✓ Keep Cloud`** bakes your live sync offset and mirrors the verified `.srt` straight into Supabase & 10TB Google Drive `Subs/` for all users/devices; **`✕ No • Fix`** blacklists the bad hash and immediately re-searches the native waterfall without AI translation unless zero native subs exist.
+- **On-Demand 20-Second Audio Speech-Onset (VAD) Subtitle Sync Core (NEW in v63.0):**
+  - Runs strictly **on-demand** when subtitles look off / when clicked (zero 20s background polling loop, zero idle CPU/RAM!). Extracts 300–3400Hz speech-band Voice Activity across `[-12s .. +12s]` using bundled `libVLC` / `MediaCodec` / `ffmpeg` and locks subtitle timing cleanly.
+- **Volumetric 3D-Shaded Articulated Cyber-Hare (NEW in v63.0):**
+  - Zero shape-glitching procedural 24-frame Muybridge rotary gallop + 16-frame seated idle (holo-clover grazing + ear grooming & blink) built from ONE conserved biomechanical 3D skeleton across Windows, Android/Smart TV, Linux & iOS.
+- **Fixed Windows In-App OTA Updater & YouTube oEmbed Live Trailer Gate (NEW in v63.0):**
+  - Repaired Windows OTA URL parsing, WinHTTP query-string handling & redirect following; added live YouTube oEmbed verification across Windows, Android, Linux & Oracle Worker so unavailable trailers are never embedded.
+- **Watch Together Zero-Loop Frame Sync & Deterministic Cloud Subtitles:** Native C++20 Background Admin Sync Engine + Keyframe-Safe Anti-Loop Hysteresis + Admin Pre-Broadcast Verified-Sync Gate across Windows, Android/Smart TV & Linux.
 
 ---
 
