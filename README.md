@@ -1,11 +1,11 @@
-# Ghosty XStream v62.0 (`Build 620000`) — Official Releases
+# Ghosty XStream v62.1 (`Build 620100`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows & Android / Smart TV**
 > *Crowned Sovereign Plasma Edition • Zero-Downloads-Pollution Cache • 28-Language Smart Subtitles • Universal Watch Together • Optional 10 TB Personal Google Drive Cloud Cinema*
 
 ---
 
-## Official Downloads (v62.0 — Latest)
+## Official Downloads (v62.1 — Latest)
 
 Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page and verify integrity against `SHA256SUMS.txt`:
 
@@ -13,10 +13,10 @@ Download exclusively from the **[Releases](https://github.com/funkysam996-maker/
 |---|---|---|
 | **Windows 10 / 11 (64-bit)** | `GhostyXStream_v62_Setup.exe` | Online installer (~19 MB). Native C++20 + WebView2 + 64-bit libVLC + Rust core (Zero Python). |
 | **Windows Full Offline (64-bit)** | `GhostyXStream_v62_FullOffline_Setup.exe` | 100% self-contained offline setup (~88 MB) bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v62.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-62.0-arm64-v8a.apk` | Signed release APK (`versionCode 620000`) with Liquid-Glass Dock & hardware-accelerated playback. |
-| **Android Mobile (Universal)** | `GhostyXStream-62.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-62.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows Portable** | `GhostyXStream_v62.1_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-62.1-arm64-v8a.apk` | Signed release APK (`versionCode 620100`) with Liquid-Glass Dock & hardware-accelerated playback. |
+| **Android Mobile (Universal)** | `GhostyXStream-62.1-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-62.1-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
@@ -29,7 +29,7 @@ Download exclusively from the **[Releases](https://github.com/funkysam996-maker/
 4. **Zero Downloads Pollution:** All transient stream & subtitle caches live strictly inside `%LOCALAPPDATA%\GhostyXStream\cache` and auto-clean on exit. Snapshots save to `Pictures\GhostySnapshots`.
 
 ### Android & Smart TV
-1. Download **`GhostyXStream-62.0-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-62.0-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
+1. Download **`GhostyXStream-62.1-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-62.1-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
 2. Enable **Install unknown apps** for your browser or file manager when prompted.
 3. Tap the APK to install or upgrade directly over any previous Ghosty XStream release (your local settings, vault, and profile stay preserved).
 
@@ -41,7 +41,10 @@ Download exclusively from the **[Releases](https://github.com/funkysam996-maker/
 
 ---
 
-## Key Highlights in v62.0
+## Key Highlights in v62.1
+- **Watch Together Zero-Loop Frame Sync & Deterministic Cloud Subtitles (NEW in v62.1):** Native C++20 Background Admin Sync Engine keeps exact `libVLC` timestamps streaming every 3.5s & instantaneously on fullscreen controls even with WebView2 hidden; Keyframe-Safe Anti-Loop Hysteresis (`1.06×/0.94×` micro-rate glide, 6.5s seek cooldown, stale snapshot guard) eliminates 2–4s playback loops across Android/Windows/Linux; deterministic SHA-256 cloud `.srt` uploads + semantic deduplication stop repeated subtitle reloads and give Admins/Co-Admins instant subtitle/OFF control.
+- **Episode-Swap Smart Subtitle Auto-Sync & Admin Pre-Broadcast Verification (NEW in v62.1):** Resets stale `subDelayMs` / `spu_delay` and clears prior episode subtitle caches on every episode swap (`Ep 1 → 2 → 3`), enforces strict `SxxExx` hard-reject + exact `-GROUP` release matching + 9s live-duration alignment + Core-5 PAL↔NTSC auto-heal, and ensures Watch Together Admins only broadcast Episode N+1's subtitle after sync verifies cleanly.
+- **10TB Google Drive Deduplication, Authentic Posters, Exact-Match Trailers & 6-Stage Integrity Gate (NEW in v62.1):** Groups cached Series cleanly into 1 card per show with a Cached Episodes quick-picker (plus new `☁ 10TB Cloud` mode pill on Android/Smart TV), replaces attachment-blocked Drive poster links with instant `HTTP 200` inline covers, prioritizes exact IMDb-ID official trailers (eliminating mismatched/duplicated clips), and hardens the Oracle Cloud Worker with `ffprobe` + 3-point `ffmpeg` frame decode verification and automatic rollback on failed uploads.
 - **Ultra-Low Windows RAM & CPU:** WebView2 renderer capped cleanly (~143–174 MB RAM, **~1.2% WebView2 CPU** during fullscreen 64-bit libVLC playback).
 - **5 Upgraded Animated Brand Emblems:** Crowned icy-plasma **Sovereign Plasma Crown (`solar_aegis`)** default icon across all platforms + new **Astral Horizon Star (`astral_horizon`)**.
 - **28-Language Smart Subtitles & Diacritics Core:** Exact release-year disambiguation (no remake mix-ups), automatic stale series/movie state purge, sticky language memory, and universal CP1250/1251/1253/1254/1255/1256 + UTF-8 mojibake repair.
