@@ -1,35 +1,35 @@
-# Ghosty XStream v61.0 (`Build 610000`) — Official Releases
+# Ghosty XStream v62.0 (`Build 620000`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows & Android / Smart TV**
 > *Crowned Sovereign Plasma Edition • Zero-Downloads-Pollution Cache • 28-Language Smart Subtitles • Universal Watch Together • Optional 10 TB Personal Google Drive Cloud Cinema*
 
 ---
 
-## Official Downloads (v61.0 — Latest)
+## Official Downloads (v62.0 — Latest)
 
 Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page and verify integrity against `SHA256SUMS.txt`:
 
 | Platform | Recommended Package | Notes |
 |---|---|---|
-| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v61_Setup.exe` | Online installer (~19 MB). Native C++20 + WebView2 + 64-bit libVLC + Rust core (Zero Python). |
-| **Windows Full Offline (64-bit)** | `GhostyXStream_v61_FullOffline_Setup.exe` | 100% self-contained offline setup (~88 MB) bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v61.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-61.0-arm64-v8a.apk` | Signed release APK (`versionCode 610000`) with Liquid-Glass Dock & hardware-accelerated playback. |
-| **Android Mobile (Universal)** | `GhostyXStream-61.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-61.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v62_Setup.exe` | Online installer (~19 MB). Native C++20 + WebView2 + 64-bit libVLC + Rust core (Zero Python). |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v62_FullOffline_Setup.exe` | 100% self-contained offline setup (~88 MB) bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v62.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-62.0-arm64-v8a.apk` | Signed release APK (`versionCode 620000`) with Liquid-Glass Dock & hardware-accelerated playback. |
+| **Android Mobile (Universal)** | `GhostyXStream-62.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-62.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
 ## Installation Instructions
 
 ### Windows (10 / 11 64-bit)
-1. Download **`GhostyXStream_v61_Setup.exe`** (or **`GhostyXStream_v61_FullOffline_Setup.exe`** for offline installs).
+1. Download **`GhostyXStream_v62_Setup.exe`** (or **`GhostyXStream_v62_FullOffline_Setup.exe`** for offline installs).
 2. Run the installer. If Windows SmartScreen prompts for an unrecognized publisher, click **More info → Run anyway** (you can verify the file hash against `SHA256SUMS.txt` first).
 3. The installer automatically closes older versions safely, registers desktop & Start Menu shortcuts with the new crowned **Sovereign Plasma** icon, and refreshes Windows Explorer's icon cache.
 4. **Zero Downloads Pollution:** All transient stream & subtitle caches live strictly inside `%LOCALAPPDATA%\GhostyXStream\cache` and auto-clean on exit. Snapshots save to `Pictures\GhostySnapshots`.
 
 ### Android & Smart TV
-1. Download **`GhostyXStream-61.0-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-61.0-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
+1. Download **`GhostyXStream-62.0-arm64-v8a.apk`** (phones/tablets) or **`GhostyXStream-62.0-SmartTV-AndroidTV.apk`** (Android TV / Google TV / Fire TV).
 2. Enable **Install unknown apps** for your browser or file manager when prompted.
 3. Tap the APK to install or upgrade directly over any previous Ghosty XStream release (your local settings, vault, and profile stay preserved).
 
@@ -41,7 +41,7 @@ Download exclusively from the **[Releases](https://github.com/funkysam996-maker/
 
 ---
 
-## Key Highlights in v61.0
+## Key Highlights in v62.0
 - **Ultra-Low Windows RAM & CPU:** WebView2 renderer capped cleanly (~143–174 MB RAM, **~1.2% WebView2 CPU** during fullscreen 64-bit libVLC playback).
 - **5 Upgraded Animated Brand Emblems:** Crowned icy-plasma **Sovereign Plasma Crown (`solar_aegis`)** default icon across all platforms + new **Astral Horizon Star (`astral_horizon`)**.
 - **28-Language Smart Subtitles & Diacritics Core:** Exact release-year disambiguation (no remake mix-ups), automatic stale series/movie state purge, sticky language memory, and universal CP1250/1251/1253/1254/1255/1256 + UTF-8 mojibake repair.
