@@ -1,39 +1,41 @@
-# Ghosty XStream v66.0 (`Build 660000`) — Official Releases
+# Ghosty XStream v67.0 (`Build 670000`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows, Linux, Android, Smart TV, iOS & Browser**
-> *Universal Wi-Fi & USB Cable TV Cast Hub (AllCast-Grade DLNA/UPnP, Roku, AirPlay, Chromecast, TV Web Receiver & USB-HDMI/RNDIS) • Google Drive Cloud TV & USB Driver Auto-Download Registry (Older Plasma, Hisense VIDAA/Linux, Samsung, LG, Panasonic, Sony, Pioneer, Philips, Apple TV & More) • Floating Top-Most Cast Control Popup • Google Drive 5TB Zero-Limit OTA • 6 Studio SFX Packs + Futuristic VFX*
+> *Permanent Supabase Free-Tier Shield + End-to-End Encrypted Google Drive Chat Vault (AES-256-GCM) • Android & iOS Native Chat Notification Bar with Direct Inline Quick-Reply • Developer-Admin-Only Global Smart Torrent/Movie/Series Websites with Optional Encrypted Login & Pause/Replace/Delete • Universal Wi-Fi & USB Cable TV Cast Hub (13-Pack Google Drive Auto-Driver Registry) • Google Drive 5TB Zero-Limit OTA • 6 Studio SFX Packs + Futuristic VFX*
 
 ---
 
-## Official Downloads (v66.0 — Latest)
+## Official Downloads (v67.0 — Latest)
 
 Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page (or update automatically inside any Ghosty XStream app via our Google Drive 5TB CDN) and verify integrity against `SHA256SUMS.txt`:
 
 | Platform | Recommended Package | Notes |
 |---|---|---|
-| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v66_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python) + Wi-Fi DLNA/Roku/AirPlay & USB/HDMI TV Cast Hub. |
-| **Windows Full Offline (64-bit)** | `GhostyXStream_v66_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v66.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-66.0-arm64-v8a.apk` | Signed release APK (`versionCode 660000`) with AllCast-grade Wi-Fi TV Cast, USB Cable/HDMI/RNDIS TV Transfer, Google Drive Auto-Driver Registry & Floating Top-Most Control Popup. |
-| **Android Mobile (Universal)** | `GhostyXStream-66.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-66.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation + D-pad SFX (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v67_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python), E2EE Encrypted Chat, Dev-Admin Global Websites & Universal Wi-Fi/USB TV Cast Hub. |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v67_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v67.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-67.0-arm64-v8a.apk` | Signed release APK (`versionCode 670000`) with Android Notification Bar Inline Chat Reply, AES-256-GCM E2EE Chat, Dev-Admin Global Websites & Wi-Fi/USB TV Cast Hub. |
+| **Android Mobile (Universal)** | `GhostyXStream-67.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-67.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation + D-pad SFX (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
-## Key Highlights in v66.0 (Includes Complete v65.0 + v66.0 Upgrades)
+## Key Highlights in v67.0 (Complete Unified v65.0 + v66.0 + v67.0 Suite)
 
-- **Universal Wi-Fi TV Casting (AllCast-Grade+) Across All 6 Platforms (NEW in v66.0):**
-  - Cast directly from Ghosty's integrated player over Wi-Fi to **Smart TVs and older networked Plasma TVs** using real **SSDP / UPnP DLNA MediaRenderer (`AVTransport` + `RenderingControl`)**, **Roku ECP (`PlayOnRoku`)**, **Apple AirPlay 2 / RAOP**, **Chromecast / mDNS**, **Miracast / Wireless Display**, and Ghosty's built-in **Universal Smart TV HTML5 Web Receiver (`/tv`)** with D-pad remote control, WebVTT subtitles, and vendor-specific DIDL-Lite subtitle quirks (`sec:CaptionInfoEx` for Samsung, strict `text/srt` + `Content-Length` for Hisense VIDAA, LG webOS/NetCast, and Panasonic Viera).
-- **USB Data Cable Video & Audio Transfer to Older Plasma, Hisense Linux & Smart TVs (NEW in v66.0):**
-  - Supports **USB-C DisplayPort Alt Mode / MHL / SlimPort -> Native HDMI `Presentation`** at the TV's **exact maximum hardware EDID resolution & refresh rate**, **USB-to-HDMI OTG bridge chipsets** (DisplayLink `0x17E9`, MacroSilicon `0x534D`/`0x345F`, Fresco Logic FL2000 `0x1D5C`, EZCast/MiraScreen `0x2D33`/`0x10D6`), **Direct USB Data Cable RNDIS/NCM LAN Cast** (`usb0`/`rndis0`/`ncm0`, zero Wi-Fi router needed for Linux/Hisense VIDAA/webOS/Kodi TVs!), plus **Legacy USB-Only Plasma TV Compatibility Remux Profiles**.
-- **Google Drive Cloud TV & USB Driver Compatibility Registry (NEW in v66.0):**
-  - 13 SHA-256-verified TV & USB Driver Packs hosted on **Google Drive 5TB Cloud Storage** covering **Hisense VIDAA/Linux/Plasma**, **Samsung Plasma/Orsay/Tizen**, **LG Plasma/NetCast/webOS**, **Panasonic Viera Plasma/MyHomeScreen**, **Sony Bravia Linux/Android**, **Pioneer Kuro Plasma**, **Philips Saphi/TitanOS**, **TCL/Roku**, **Vizio SmartCast/VIA**, **Toshiba/Sharp/Vestel Linux**, **Apple TV/tvOS/AirPlay**, **Android TV/Fire TV/Kodi/Xbox/PS**, and **USB-HDMI Bridge Chipsets**.
-  - When a TV or USB cable is detected, Ghosty automatically identifies the TV/chipset, downloads & SHA-256-verifies the exact optimal driver pack from Google Drive, and caches it locally for offline use.
-- **Floating Always-On-Top Cast Choice Buttons Popup + Full In-App TV Cast Settings (NEW in v66.0):**
-  - Automatically displays a sleek Liquid-Glass **Cast & USB Transfer Choice Case** on top of everything (`SYSTEM_ALERT_WINDOW` / Always-On-Top Window / Top Overlay + interactive Notification) with instant controls for **Resolution (`TV Max Native`, 4K, 1080p, 1366×768 Plasma, 720p, 480p)**, **Audio Routing (Send to TV / Phone-PC Only / Dual Sync + Volume + Codec)**, **Plasma Overscan Safe-Zone (0% / -2% / -3% / -5%)**, **Aspect Fit**, **Subtitles Toggle**, **Transport Mode**, and **Live Playback Controls**.
-  - Full **TV Cast & USB Cable Transfer Settings** section inside every app's Studio tab to customize all default behaviors, pre-download drivers for offline use, and manage cache.
-- **Complete v65.0 Foundation Included & Verified:**
-  - Google Drive 5TB Primary OTA Auto-Updates (Supabase Storage kept < 6% of Free Tier!), Zero-JWT License Key Activation + 256-bit HMAC-SHA256 security hardening, Next-Gen Futuristic Snow/Rain/Splash/Spirit Hare/Cyber-Crystal Bats VFX, 6 Studio SFX Packs + Custom `StartupMusic`, and Developer Admin Aspect & Section Visibility Controls.
+- **Permanent Supabase Free-Tier Shield + Encrypted Google Drive Chat Vault (NEW in v67.0):**
+  - Migrates all chat media & chat archives onto **5TB Google Drive Cloud Storage** (`Encrypted_Chat_Vault/`) using cross-platform **Signal/WhatsApp-grade AES-256-GCM + Zlib End-to-End Authenticated Encryption (`GXS_E2EE_V2`)** interoperable across Android, Windows, Linux, iOS, and Browser Extension.
+  - Adaptive Free-Tier-safe polling (incremental cursors, 15-minute local caches for global config & websites, idle/background backoff, signed-out pause) cuts Supabase Log Ingestion & Egress by >90%, keeping every Free Plan quota safely in the green permanently.
+- **Android & iOS Native Notification Bar Chat Alerts with Direct Inline Quick-Reply (NEW in v67.0):**
+  - **Android Phones & Tablets**: Real `NotificationCompat.MessagingStyle` notifications with **`RemoteInput` Inline Reply** right in the notification shade (encrypts & sends E2EE replies without opening the app!) plus **Open Chat** deep-link and **Mark Read**.
+  - **iOS iPhone & iPad**: Real `UNUserNotificationCenter` interactive notifications with **`UNTextInputNotificationAction` ("Reply")** directly on lock screen & notification banners plus **Open Chat** deep-link.
+- **Developer-Admin-Only Global Smart "+ Add Website" with Optional Encrypted Login & Full Governance (NEW in v67.0):**
+  - Strictly restricted to verified **Developer Admins** (`rpc_admin_*` server-enforced), while automatically propagating every **Active** website to **all users and all 6 apps**!
+  - Optional account login toggle (`Username`, masked `Password`, `Form Login` / `HTTP Basic Auth` / `Cookie Header`, optional `Login URL`) stored with server-side **pgcrypto AES-256 encryption** — or leave blank for public websites.
+  - Full live control panel to **Inspect Active/Paused Websites**, **Test Connectivity**, **Pause/Resume**, **Edit/Replace**, or **Delete** any linked search website across all apps instantly.
+- **Complete v66.0 Universal Wi-Fi & USB Cable TV Cast Hub Included:**
+  - AllCast-grade Wi-Fi SSDP/DLNA (`AVTransport`/`RenderingControl` with Samsung/Hisense/LG/Panasonic subtitle quirks), Roku ECP, AirPlay 2, Universal `/tv` Web Receiver, USB-HDMI `Presentation` at TV Max Native resolution, USB-OTG bridge chipset detection, Direct USB-RNDIS Cable Cast, 13-pack Google Drive Auto-Driver Registry (SHA-256 verified), Floating Always-On-Top Control Popup & Studio Cast Settings.
+- **Complete v65.0 Sovereign Foundation Included:**
+  - Google Drive 5TB Primary OTA Auto-Updates, Zero-JWT HMAC-SHA256 Hardened License Key Activation, 6 Studio SFX Packs + Custom `StartupMusic`, Next-Gen Futuristic Snow/Rain/Splash/Spirit Hare/Cyber-Crystal Bats VFX, and Developer Admin Global Aspect & Section Visibility Editor.
 
 ---
 
