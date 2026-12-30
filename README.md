@@ -1,39 +1,41 @@
-# Ghosty XStream v68.0 (`Build 680000`) — Official Releases
+# Ghosty XStream v69.0 (`Build 690000`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows, Linux, Android, Smart TV, iOS & Browser**
-> *Instant <150ms Realtime Chat & Fixed Private Video/Audio Calling (Notification Bar Ring + Crisp Undistorted Front Camera) • 19-Pack Universal Multi-Device USB & Wi-Fi Direct Cast Hub (Zero-Install Receiver Popup + Sender-Controlled Settings) • 5 Animated Snow Styles & 7 Futuristic Animated Backgrounds (Dev-Admin Global Picker) • Remote Hot-Patch Engine • Supabase Free-Tier Hard-Cap Shield & 50,000 MAU Upgrade Guardian*
+> *SmartSync Core v69 (<100ms Instant Calls & Chats Without Ever Closing/Reopening!) • Bulletproof Universal USB & Wi-Fi Direct Cast Hub (Zero Glitch/Auto-Close on Android, Laptop, Plasma & Smart TV!) • Photorealistic Libbrecht Dendritic Snow Crystals, Real European Wild Hare & Real Chiroptera Nocturnal Bats • 5 Brand-New Unique Seasonal Decorations (Blown-Glass Christmas Lights Preserved!) • Evolution Telemetry Auto-Fixes*
 
 ---
 
-## Official Downloads (v68.0 — Latest)
+## Official Downloads (v69.0 — Latest)
 
 Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page (or update automatically inside any Ghosty XStream app via our 5TB Google Drive CDN) and verify integrity against `SHA256SUMS.txt`:
 
 | Platform | Recommended Package | Notes |
 |---|---|---|
-| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v68_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python), Instant Realtime Chat & Fixed Private Calls, 19-Pack Universal USB/Wi-Fi Direct Cast Hub (with ADB USB popup launch), 5 Snow Styles & 7 Futuristic Backgrounds, Dev-Admin 50k MAU Quota Guard & Remote Hot-Patch. |
-| **Windows Full Offline (64-bit)** | `GhostyXStream_v68_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v68.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-68.0-arm64-v8a.apk` | Signed release APK (`versionCode 680000`) with Fixed Sharp Aspect-Fill Front Camera, Incoming Call Notification Bar (`Accept`/`Decline`) + Looping Ringtone, Instant <150ms Realtime Chat, 5 Animated Snow Styles + 7 Futuristic Backgrounds & 19-Pack Universal USB/Wi-Fi Cast Hub. |
-| **Android Mobile (Universal)** | `GhostyXStream-68.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-68.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation, 5 Snow Styles, 7 Futuristic Backgrounds & Instant Realtime Chat (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v69_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python), SmartSync Core v69 (<100ms cross-platform Calls & DMs), Photorealistic Macro Snowflakes, Real Wild Hare & Bats, 5 Unique Non-Christmas Seasonal Decorations (Christmas lights preserved!), Universal USB/Wi-Fi Direct Cast Hub. |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v69_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v69.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-69.0-arm64-v8a.apk` | Signed release APK (`versionCode 690000`) with Fixed Bulletproof USB/Wi-Fi Direct Cast Menu (zero glitch/close on Laptop & Plasma TV!), SmartSync Core v69 instant Calls & Chats (no app reopen needed!), Photorealistic Dendritic Snow Crystals, Real Wild Hare & Bats, 5 Unique Seasonal Decorations, Lottie Crash Guard & Stalled-Swarm Auto-Booster. |
+| **Android Mobile (Universal)** | `GhostyXStream-69.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-69.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation, SmartSync Core v69, Photorealistic Seasonal VFX & Universal Cast (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
-## Key Highlights in v68.0
+## Key Highlights in v69.0
 
-- **Instant <150ms Realtime Chat + Fixed Private Video & Audio Calls (All 6 Apps):**
-  - Switched Chat & Private Call signaling to **Supabase Realtime WebSocket Broadcast** (0 bytes DB storage, >90% lower Log Ingestion) paired with fixed `account_sessions` (`token_hash` / `account_email`) durable RPC fallback.
-  - **Crisp Undistorted Front Camera**: Proper Android Camera2 `StreamConfigurationMap` sizing + `SENSOR_ORIENTATION` + aspect-preserving center-crop Matrix + front mirror, plus HD `1280x720` `object-fit: cover` across WebRTC/Windows/Linux/iOS/Extension.
-  - **Guaranteed Incoming Call Alerts Everywhere**: Looping `CallRingtone.mp3` + popup Accept/Decline overlay over ANY tab/screen + native Android Notification Bar `CallStyle` incoming call alert (green **Accept** & red **Decline** buttons directly from the shade/lockscreen!) & iOS/Desktop OS call notifications.
-  - **Compressed 100% Google Drive Chat Media Vault**: Outgoing images & media are compressed, `GXE2` AES-256-GCM encrypted, and stored on 5TB Google Drive (`Encrypted_Chat_Vault/`) with zero Supabase Storage bloat.
-- **Universal Multi-Device USB Direct Cast & Wi-Fi Cast Hub + 19-Pack 5TB Google Drive Driver Vault:**
-  - Expanded from 13 to **19 SHA-256-verified compressed driver packs** on 5TB Google Drive covering **Android Phones/Tablets (`adb reverse`/`scrcpy`/RNDIS)**, **iOS iPhone/iPad (`usbmuxd`/`iproxy`/AirPlay)**, **Windows PCs/Laptops (WinUSB/RNDIS/NCM/UVC/FCast)**, **Linux PCs/Laptops (`udev`/GStreamer/UxPlay/FCast)**, **Zero-Install Smart TV Interactive Receiver**, **Cross-Device USB Tunnel Kit**, and all **13 Smart TV & Legacy Plasma families**.
-  - **Zero-Install Receiver Confirmation Popup + Sender-Controlled Settings**: Target Smart TVs, phones, or PCs (even WITHOUT Ghosty XStream installed!) display a sleek `[✓ Accept Direct Cast] / [✕ Decline]` confirmation prompt while **100% of live stream settings** (Resolution, Aspect/Fit, Overscan Fix, Audio Output/Mute, Subtitles, Play/Pause/Seek) stay in the hands of the sender app!
-- **5 Distinct Animated Snow Styles + All-App Particle Studio + 7 Futuristic Animated Backgrounds (Dev-Admin Global Picker):**
-  - 5 bespoke animated snow styles (`Alpine Powder`, `Moonlit Starlight`, `Velvet Cinema`, `Arctic Breeze`, `Aurora Frost`) + futuristic particle styles (`Quantum Dust`, `Aurora Embers`, `Cyber Fireflies`, `Starfield Warp`) + 7 responsive futuristic animated backgrounds (`Quantum Nebula`, `Cyber Horizon`, `Liquid Obsidian`, `Holographic Prism`, `Deep Starfield`, `Neural Matrix`, `Cinema Dark`) pushable globally to all users & all 6 apps by Developer Admin.
-- **Global Websites Push Fix + Remote Hot-Patch Layer + Supabase Free-Tier Hard-Cap Shield & 50,000 MAU Upgrade Guardian:**
-  - Fixed `record "v_existing" is not assigned yet` in `rpc_admin_upsert_global_website`, added `rpc_get_remote_hotfix` for zero-reinstall emergency patches, and added live Dev-Admin **Supabase Free-Tier Health & 50,000 MAU Upgrade Warnings** across all apps.
+- **SmartSync Core v69 — Instant (<100ms) Calls & Chats Without Ever Closing or Reopening the App (ALL 6 Apps):**
+  - Unified ALL 6 platforms (Android, Smart TV, Windows, Linux, iOS Native, iOS PWA, Browser Extension) onto ONE canonical Phoenix Realtime protocol (`ghosty_inbox_<slug>`, `ghosty_calls_<slug>`, `ghosty_chat_<slug>`, `ghosty_global_policy`).
+  - Added a **Personal Universal Inbox** (`ghosty_inbox_<slug>`) that stays subscribed across EVERY tab (Discover, Cinema, Settings, Global Lounge) so incoming private video/audio calls and private DMs pop up **instantly (<100ms)** with ringtone & notification shade alerts — NEVER requiring an app restart!
+  - Added a **Persistent Outbox Queue** (zero silent drops while reconnecting), **15-second Heartbeat RTT Watchdog** (instant zombie-socket detection & 400ms recovery), Android `ConnectivityManager.NetworkCallback` Wi-Fi/5G auto-heal, and automatic foreground catch-up sync — while keeping Supabase Free-Tier Log Ingestion near zero!
+- **Bulletproof Universal USB & Wi-Fi Direct Cast Hub (Android, Smart TV, Laptop, Plasma TV, PC, Linux, iOS):**
+  - Eliminated the Android USB/Wi-Fi Cast popup immediate-close race condition (`dismissFloatingPopupSync()`), added a 3.5s hardware burst coalescer so duplicate USB/HDMI/RNDIS intents update in-place without flickering or closing, expanded `AndroidManifest.xml` `configChanges`, and added instant standard USB cable plug-in detection with 1-tap USB Tethering/RNDIS + HDMI Presentation + DLNA + Zero-Install `/tv` QR Receiver controls!
+- **Museum-Grade Photorealistic Snowflakes, Natural Particles, Real Wild Hare & Real Nocturnal Bats:**
+  - Replaced ALL unrealistic dot/circle snowflakes across all 6 apps with **20 real Libbrecht macro dendritic ice crystals** across 5 distinct snow styles (`Alpine Stellar Dendrites`, `Fernlike Diamond Crystals`, `Hexagonal Ice Sector Plates`, `Rimed Arctic Ice Stars`, `Aurora Prismatic Crystals`).
+  - Replaced ALL childish/distorted creatures with **uniform-scale photorealistic European Wild Hare** (Muybridge bounding/gallop + alert/foraging/grooming cycles) and **photorealistic Nocturnal Microbat** (articulated finger-bone patagium flight wingbeat + upside-down roosting poses), plus photorealistic Maple/Oak leaves, Sakura blossoms, 3D Velvet Rose petals, Emerald leaves, faceted crystal prisms, glowing fire embers, macro fireflies, and crystal raindrops!
+- **Preserved Blown-Glass Christmas Lights + 5 Brand-New Unique Seasonal Decorations:**
+  - **Christmas** keeps the beloved blown-glass Christmas lights **100% untouched**.
+  - **Halloween, Easter, Spring, Summer, and Autumn** now each feature their own bespoke luxury top-border decorations (Gothic wrought-iron lanterns, bronze carved jack-o'-lantern & silver spiderweb corners; hand-painted porcelain Easter eggs & pussy-willow sprigs; overhanging Japanese Sakura blossom boughs & glowing silk lanterns; sunlit tropical monstera canopy, twilight firefly mason jars & crystal sun-catchers; hammered-copper harvest lanterns, crimson maple & oak/acorn clusters) — ZERO Christmas bulbs on non-Christmas seasons!
+- **Evolution Automation & Live User Telemetry Auto-Fixes:**
+  - Fixed Android `LottieAnimationView` crash guard, Linux `handle_toggle_privacy_mode` `_log` AttributeError, Extension `chrome.storage.local` undefined TypeError, Supabase `rpc_admin_get_quota_health` `last_used_at` column fix, and added stalled-swarm tracker boost + DNS resilience!
 
 ---
 
