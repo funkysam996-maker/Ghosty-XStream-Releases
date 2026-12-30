@@ -1,40 +1,39 @@
-# Ghosty XStream v67.0 (`Build 670000`) — Official Releases
+# Ghosty XStream v68.0 (`Build 680000`) — Official Releases
 
 > **Sovereign Native Cross-Platform 4K HDR Media Suite for Windows, Linux, Android, Smart TV, iOS & Browser**
-> *Instagram-Style Private Video & Audio Calling + 12 Pro Real-Time Video Filters • Rearranged Modern E2EE Chat • Upgraded 6-Pack Minimalistic Futuristic SFX + Dev-Admin Custom Mix & Upload SFX Studio • Permanent Supabase Free-Tier Memory & Storage Shield + Encrypted Google Drive Chat Vault • Android & iOS Notification Bar Inline Reply • Dev-Admin Global Smart Websites • Universal Wi-Fi & USB TV Cast Hub*
+> *Instant <150ms Realtime Chat & Fixed Private Video/Audio Calling (Notification Bar Ring + Crisp Undistorted Front Camera) • 19-Pack Universal Multi-Device USB & Wi-Fi Direct Cast Hub (Zero-Install Receiver Popup + Sender-Controlled Settings) • 5 Animated Snow Styles & 7 Futuristic Animated Backgrounds (Dev-Admin Global Picker) • Remote Hot-Patch Engine • Supabase Free-Tier Hard-Cap Shield & 50,000 MAU Upgrade Guardian*
 
 ---
 
-## Official Downloads (v67.0 — Latest)
+## Official Downloads (v68.0 — Latest)
 
-Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page (or update automatically inside any Ghosty XStream app via our Google Drive 5TB CDN) and verify integrity against `SHA256SUMS.txt`:
+Download exclusively from the **[Releases](https://github.com/funkysam996-maker/Ghosty-XStream-Releases/releases/latest)** page (or update automatically inside any Ghosty XStream app via our 5TB Google Drive CDN) and verify integrity against `SHA256SUMS.txt`:
 
 | Platform | Recommended Package | Notes |
 |---|---|---|
-| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v67_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python), Instagram-style WebRTC Calls + 12 Pro Filters, Rearranged E2EE Chat, Custom SFX Studio, Dev-Admin Global Websites & Universal Wi-Fi/USB TV Cast Hub. |
-| **Windows Full Offline (64-bit)** | `GhostyXStream_v67_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
-| **Windows Portable** | `GhostyXStream_v67.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
-| **Android Mobile (Modern 64-bit)** | `GhostyXStream-67.0-arm64-v8a.apk` | Signed release APK (`versionCode 670000`) with Instagram-style Video/Audio Calls + 12 Pro Filters, Notification Bar Inline Chat Reply, AES-256-GCM E2EE Chat, Custom SFX Studio, Dev-Admin Global Websites & Wi-Fi/USB TV Cast Hub. |
-| **Android Mobile (Universal)** | `GhostyXStream-67.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
-| **Android TV / Google TV / Smart TV** | `GhostyXStream-67.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation + upgraded 19-event futuristic SFX (`arm64-v8a` & `armeabi-v7a` splits also included). |
+| **Windows 10 / 11 (64-bit)** | `GhostyXStream_v68_Setup.exe` | Online installer. Native C++20 + WebView2 + 64-bit libVLC (Zero Python), Instant Realtime Chat & Fixed Private Calls, 19-Pack Universal USB/Wi-Fi Direct Cast Hub (with ADB USB popup launch), 5 Snow Styles & 7 Futuristic Backgrounds, Dev-Admin 50k MAU Quota Guard & Remote Hot-Patch. |
+| **Windows Full Offline (64-bit)** | `GhostyXStream_v68_FullOffline_Setup.exe` | 100% self-contained offline setup bundling all native runtimes. |
+| **Windows Portable** | `GhostyXStream_v68.0_Windows_Universal_Suite.zip` | Unzip and run `GhostyXStream.exe` directly. |
+| **Android Mobile (Modern 64-bit)** | `GhostyXStream-68.0-arm64-v8a.apk` | Signed release APK (`versionCode 680000`) with Fixed Sharp Aspect-Fill Front Camera, Incoming Call Notification Bar (`Accept`/`Decline`) + Looping Ringtone, Instant <150ms Realtime Chat, 5 Animated Snow Styles + 7 Futuristic Backgrounds & 19-Pack Universal USB/Wi-Fi Cast Hub. |
+| **Android Mobile (Universal)** | `GhostyXStream-68.0-Native-Kotlin-Universal.apk` | Dual-ABI (`arm64-v8a` + `armeabi-v7a`) for any Android 8.0+ phone or tablet. |
+| **Android TV / Google TV / Smart TV** | `GhostyXStream-68.0-SmartTV-AndroidTV.apk` | Leanback D-Pad TV UI with 1-click remote navigation, 5 Snow Styles, 7 Futuristic Backgrounds & Instant Realtime Chat (`arm64-v8a` & `armeabi-v7a` splits also included). |
 
 ---
 
-## Key Highlights in v67.0 (Complete Unified v65.0 + v66.0 + v67.0 Suite)
+## Key Highlights in v68.0
 
-- **Instagram-Style Private Video & Audio Calls + 12 Pro Real-Time Video Filters & Modern Chat (NEW in v67.0):**
-  - Rearranged sleek 2-pane modern Chat UI with online indicators, `🔒 AES-256-GCM` E2EE badge, **📞 Audio Call** & **📹 Video Call** buttons right in the chat header, smooth bubbles, inline decrypted media, and `MessageSent` SFX.
-  - Private P2P WebRTC Video & Audio calls with zero-bloat ephemeral signaling (3-minute auto-TTL & 100-row cap), animated incoming call ring screen (`CallRingtone`), draggable PiP local preview, live timer, floating emoji reactions (`❤️ 🔥 😂 👏 ✨`), Instagram bottom pill dock (Camera On/Off, Mic Mute, Flip Camera, Pro Effects, Speaker, Red End Call), and **12 Pro Real-Time Video Filters** (`Original`, `Paris`, `Oslo`, `Lagos`, `Melbourne`, `Tokyo`, `Neon Cyber`, `Golden Hour`, `Studio Beauty`, `Portrait Blur`, `Cinema 35mm`, `Vintage VHS`).
-- **Upgraded 6-Pack Minimalistic Futuristic Soft SFX + Dev-Admin Global Default Aspect & Custom SFX Composer (NEW in v67.0):**
-  - New `Original Ghosty Minimal Future ★` pack with dedicated zero-lag `Click`, `Click2`, `DoubleClick`, `Hover`, `MessageSent`, `CallRingtone`, `CallConnect`, `CallEnd`, and `StartupMusic`, plus all 5 futuristic packs re-mastered for silky-soft, non-noisy polish across **19 events**.
-  - **Dev-Admin Global Default Aspect & Custom SFX Studio**: Choose the global default app aspect and default SFX pack for all users & all 6 apps, build a custom mix-and-match SFX pack from every existing pack, or upload custom audio files directly from device storage without bloating Supabase Storage.
-- **Permanent Supabase Free-Tier Memory & Storage Shield + Encrypted Google Drive Chat Vault (NEW in v67.0):**
-  - Offloads all chat media & encrypted history onto **5TB Google Drive Cloud Storage** (`Encrypted_Chat_Vault/`) with cross-platform **AES-256-GCM + Zlib (`GXS_E2EE_V2`)**, auto-cap DB triggers, 1-click Dev-Admin Memory Shield cleaner, and >90% polling reduction.
-- **Android & iOS Native Notification Bar Chat Alerts with Direct Inline Quick-Reply (NEW in v67.0):**
-  - Android `NotificationCompat.MessagingStyle` + `RemoteInput` reply (`GhostyChatReplyReceiver`) and iOS `UNUserNotificationCenter` `UNTextInputNotificationAction` ("Reply") + **Open Chat** deep-link.
-- **Developer-Admin-Only Global Smart "+ Add Website" with Optional Encrypted Login & Governance (NEW in v67.0):**
-  - Dev-Admin-only control to add public or pgcrypto AES-256 account-protected movie/series/torrent search websites globally across all users & apps, with Test Connectivity, Pause/Resume, Edit/Replace, and Delete.
-- **Complete v66.0 Universal Wi-Fi & USB Cable TV Cast Hub & v65.0 Sovereign Foundation Included.**
+- **Instant <150ms Realtime Chat + Fixed Private Video & Audio Calls (All 6 Apps):**
+  - Switched Chat & Private Call signaling to **Supabase Realtime WebSocket Broadcast** (0 bytes DB storage, >90% lower Log Ingestion) paired with fixed `account_sessions` (`token_hash` / `account_email`) durable RPC fallback.
+  - **Crisp Undistorted Front Camera**: Proper Android Camera2 `StreamConfigurationMap` sizing + `SENSOR_ORIENTATION` + aspect-preserving center-crop Matrix + front mirror, plus HD `1280x720` `object-fit: cover` across WebRTC/Windows/Linux/iOS/Extension.
+  - **Guaranteed Incoming Call Alerts Everywhere**: Looping `CallRingtone.mp3` + popup Accept/Decline overlay over ANY tab/screen + native Android Notification Bar `CallStyle` incoming call alert (green **Accept** & red **Decline** buttons directly from the shade/lockscreen!) & iOS/Desktop OS call notifications.
+  - **Compressed 100% Google Drive Chat Media Vault**: Outgoing images & media are compressed, `GXE2` AES-256-GCM encrypted, and stored on 5TB Google Drive (`Encrypted_Chat_Vault/`) with zero Supabase Storage bloat.
+- **Universal Multi-Device USB Direct Cast & Wi-Fi Cast Hub + 19-Pack 5TB Google Drive Driver Vault:**
+  - Expanded from 13 to **19 SHA-256-verified compressed driver packs** on 5TB Google Drive covering **Android Phones/Tablets (`adb reverse`/`scrcpy`/RNDIS)**, **iOS iPhone/iPad (`usbmuxd`/`iproxy`/AirPlay)**, **Windows PCs/Laptops (WinUSB/RNDIS/NCM/UVC/FCast)**, **Linux PCs/Laptops (`udev`/GStreamer/UxPlay/FCast)**, **Zero-Install Smart TV Interactive Receiver**, **Cross-Device USB Tunnel Kit**, and all **13 Smart TV & Legacy Plasma families**.
+  - **Zero-Install Receiver Confirmation Popup + Sender-Controlled Settings**: Target Smart TVs, phones, or PCs (even WITHOUT Ghosty XStream installed!) display a sleek `[✓ Accept Direct Cast] / [✕ Decline]` confirmation prompt while **100% of live stream settings** (Resolution, Aspect/Fit, Overscan Fix, Audio Output/Mute, Subtitles, Play/Pause/Seek) stay in the hands of the sender app!
+- **5 Distinct Animated Snow Styles + All-App Particle Studio + 7 Futuristic Animated Backgrounds (Dev-Admin Global Picker):**
+  - 5 bespoke animated snow styles (`Alpine Powder`, `Moonlit Starlight`, `Velvet Cinema`, `Arctic Breeze`, `Aurora Frost`) + futuristic particle styles (`Quantum Dust`, `Aurora Embers`, `Cyber Fireflies`, `Starfield Warp`) + 7 responsive futuristic animated backgrounds (`Quantum Nebula`, `Cyber Horizon`, `Liquid Obsidian`, `Holographic Prism`, `Deep Starfield`, `Neural Matrix`, `Cinema Dark`) pushable globally to all users & all 6 apps by Developer Admin.
+- **Global Websites Push Fix + Remote Hot-Patch Layer + Supabase Free-Tier Hard-Cap Shield & 50,000 MAU Upgrade Guardian:**
+  - Fixed `record "v_existing" is not assigned yet` in `rpc_admin_upsert_global_website`, added `rpc_get_remote_hotfix` for zero-reinstall emergency patches, and added live Dev-Admin **Supabase Free-Tier Health & 50,000 MAU Upgrade Warnings** across all apps.
 
 ---
 
